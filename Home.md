@@ -7,4 +7,4 @@ I have researched on the different Jook websites, for answer this problematic, I
 
 the use of this method is in fact known as an anti-pattern. Use the generic typing is a bad idea.
 
-![](https://github.com/jbrulez/homeWorkJooq/blob/master/typage%20genric.tiff)
+![](https://github.com/jbrulez/homeWorkJooq/blob/master/typage%20genric.png)
