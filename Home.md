@@ -89,3 +89,7 @@ To allow for simple API evolution, design your composite objects to have methods
 All of a sudden, you will find yourself with an “almost-visitor” pattern again, where context=visitor, “visit” and “accept”=”your proprietary method names”
 The “Context Pattern” is at the same time intuitive like the “Composite Pattern”, and powerful as the “Visitor Pattern”, combining the best of both worlds.
 
+source: https://blog.jooq.org/tag/design-pattern/
+
+## Jimmy BRULEZ
+### Etudiant Master 2 GL
