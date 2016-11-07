@@ -5,6 +5,7 @@ Basically, a factory is class that has a static method for building an object of
 - a lot of configuration
 - a lot of parameters
 - to specify JNI libraries
+
 Be warned, a factory will not resolve everything because your API is complex. A good refactoring would actually be much better, maybe mandatory, but I digress. So, the factory pattern is well suited in providing a fluent mechanism to build objects. Typically, we could use a minimal example:
 
 ![](https://github.com/jbrulez/homeWorkJooq/blob/master/foo.png)
