@@ -7,8 +7,7 @@ Basically, a factory is class that has a static method for building an object of
 - to specify JNI libraries
 Be warned, a factory will not resolve everything because your API is complex. A good refactoring would actually be much better, maybe mandatory, but I digress. So, the factory pattern is well suited in providing a fluent mechanism to build objects. Typically, we could use a minimal example:
 
-foofac
-
+![](https://github.com/jbrulez/homeWorkJooq/blob/master/foo.png)
 
 In the JDK you can find the Calendar#getInstance() method that is similar to the previous example, among others
 
@@ -17,16 +16,14 @@ This is a concept of mine which consists of creating a JavaBean, which does not 
 
 These objects are particularly useful when used as context when calling a method. In some cases I like to provide a contextual object to a method instead of having a long list of parameters for that method. This allows me to add parameters to a method by avoiding method chaining in its declaration. Let’s see an example:
 
-
-someclasse
+![](https://github.com/jbrulez/homeWorkJooq/blob/master/someclass.png)
 
 If I need more parameters I just need to update the contextual bean. In the case of a contextual object, I like to write a fluent API because I know those beans will never be serialized and only ever be used as helper objects.
 
 jOOQ
 If you take a look at the jOOQ library, you will discover a very good example of a fluent API. For writing an SQL query using jOOQ, you can write something like this:
 
-jooq
-
+![](https://github.com/jbrulez/homeWorkJooq/blob/master/jooq.png)
 
 In this particular case, a fluent API shows one of its great potential by abstracting the Object language to be as fluent as the SQL grammar by:
 
